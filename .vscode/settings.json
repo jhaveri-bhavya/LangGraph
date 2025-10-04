@@ -1,0 +1,13 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
+    "python-envs.pythonProjects": [],
+    // Ensure terminal uses the same Python environment as selected interpreter
+    "python.terminal.activateEnvironment": true,
+
+    // Optional: disable conda base auto-activation if you don't want it
+    "python.conda.activateEnvironment": false,
+
+    // Optional but recommended: always show which interpreter is selected
+    "python.showInterpreterStatusBar": true
+}
